@@ -29,4 +29,5 @@ shifts the reference voltage and therefore the regulated output.
 ## Repository contents
 
 - Schematic
+- Spice Simulation
 - Photos
